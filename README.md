@@ -1,2 +1,1 @@
-# VTOL-VR-zh-TW
-Repositorie for VTOL VR zh-TW
+# VTOL VR Traditional Chinese Localization Project
